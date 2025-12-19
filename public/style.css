@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background-color: #f0f0f0; margin:0; padding:0; text-align:center; }
+#container { max-width: 800px; margin:auto; padding:20px; }
+.hidden { display: none; }
+.correct { background-color: #4caf50; color:white; padding:5px; }
+.partial { background-color: #ffeb3b; color:black; padding:5px; }
+.incorrect { background-color: #f44336; color:white; padding:5px; }
+button { margin: 5px; padding: 10px 15px; }
